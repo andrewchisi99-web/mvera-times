@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mvera Times</title>
+</head>
+
+<body>
+
+<h2>Mvera Times 📩</h2>
+
+<input id="msg" placeholder="Type message">
+<button onclick="send()">Send</button>
+
+<div id="chat"></div>
+
+<script>
+function send() {
+  let text = document.getElementById("msg").value;
+  let chat = document.getElementById("chat");
+
+  if(text === "") return;
+
+  chat.innerHTML += "<p><b>You:</b> " + text + "</p>";
+  chat.innerHTML += "<p><b>Reply:</b> Message received ✅</p>";
+
+  document.getElementById("msg").value = "";
+}
+</script>
+
+</body>
+</html>
